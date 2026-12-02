@@ -1,5 +1,11 @@
 # ReverseVerb
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 Reverse-reverb swell generator for snares, hats, claps (or any one-shot). Built for DnB / dubstep / breaks. VST3 + CLAP + Standalone (AU on macOS), made with JUCE.
 
 Load a hit, dial in the reverb, and you instantly get a reversed-reverb swell that rises into the hit. Browse a whole folder of samples with `<` `>`, drag the result straight into your DAW, or export a WAV.
